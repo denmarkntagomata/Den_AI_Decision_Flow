@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --gold: #FFC908;
+  --maroon: #8B1300;
+  --ink: #1A1006;
+  --paper: #F1F1F1;
+  --panel: #241a0f;
+  --panel-border: #3a2a17;
+  --yes: #22c55e;
+  --no: #ef4444;
+}
+
+body {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.react-flow__attribution {
+  display: none;
+}
+
+.react-flow__controls-button {
+  background: var(--panel) !important;
+  border-bottom: 1px solid var(--panel-border) !important;
+  color: var(--paper) !important;
+}
+
+.react-flow__controls-button:hover {
+  background: var(--maroon) !important;
+}
+
+.react-flow__minimap {
+  background: var(--panel) !important;
+}
